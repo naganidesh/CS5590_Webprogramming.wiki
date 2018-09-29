@@ -1,2 +1,2 @@
 CREATED AN APPLICATION WHICH TRANSLATES TEXT FROM ONE LANGUAGE TO ANOTHER USING YANDEX TRANSLATE API AND THE OUTPUT IS A SHOWN BELOW
-![](https://raw.githubusercontent.com/naganidesh/CS5590_Webprogramming/master/ICP5/DOCUMENTATION/translate.PNG)
+https://github.com/naganidesh/CS5590_Webprogramming/blob/master/ICP5/DOCUMENTATION/icp%205.PNG
