@@ -1,4 +1,4 @@
-**TASK 1**
+    **TASK 1**
 *  DEVELOPED A TIC-TAC-TOE GAME WITH ANGULAR JS
 * Angular js is a client-side javascript framework. This is a user-friendly framework.
 * Angular js having such a unique feature like Two-way binding.
