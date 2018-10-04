@@ -8,4 +8,12 @@
 
  **TASK 2**
 
- 
+ CREATED AN APPLICATION WHICH WILL SHOWS THE DESIRED VIDEOS BASED ON THE KEYWORDS BY USING THE YOUTUBE API
+We had created an API key in the Google API and services and used to retrieve the data
+
+
+The homepage for our video search application is shown below
+
+
+We used the HTTP services in angularjs to perform youtube API
+when we search for any keywords it will display the top 5 videos in the youtube and the outputs are shown below
