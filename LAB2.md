@@ -13,7 +13,7 @@ We had created an API key in the Google API and services and used to retrieve th
 
 
 The homepage for our video search application is shown below
-
+![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/LAB2/DOCUMENTATION/youtube%20api.JPG)
 
 We used the HTTP services in angularjs to perform youtube API
 when we search for any keywords it will display the top 5 videos in the youtube and the outputs are shown below
