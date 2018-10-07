@@ -1,7 +1,7 @@
  ***ZOOM** 
 -> First we have created a function zoom and in that, we have created a variable named svggroup.
    In that variable, we have passed some parameters into it.
-   ![](C:\Users\phanm\Desktop\1.PNG)
+   ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/ICP7/DOCUMENTATION/1.PNG)
 -> Here we call svggroup and in that we create another variable basesvg in which we add the append parent groups into it.
    in basesvg we give the details which are to be zoomed.
 
