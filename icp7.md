@@ -4,7 +4,7 @@
    ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/ICP7/DOCUMENTATION/1.PNG)
 -> Here we call svggroup and in that we create another variable basesvg in which we add the append parent groups into it.
    in basesvg we give the details which are to be zoomed.
-
+    ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/ICP7/DOCUMENTATION/2.PNG)
 # * **COLLAPSE**
 -> We write a function for collapse if the parent node has a child them the nide will get collapsed else if the node has a 
     child then the node cannot be collapsed.
