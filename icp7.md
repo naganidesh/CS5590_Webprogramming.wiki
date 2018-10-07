@@ -1,4 +1,4 @@
-**ZOOM**
+* **ZOOM**
 -> First we have created a function zoom and in that, we have created a variable named svggroup.
    In that variable, we have passed some parameters into it.
    ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/ICP7/DOCUMENTATION/1.PNG)
