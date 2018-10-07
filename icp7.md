@@ -8,7 +8,7 @@
 # * **COLLAPSE**
 -> We write a function for collapse if the parent node has a child them the nide will get collapsed else if the node has a 
     child then the node cannot be collapsed.
-
+    ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/ICP7/DOCUMENTATION/3.PNG)
 # **DRAG AND DROP**
 -> To create a drag and drop first we have initialized a function initiateDrag in which we create two variables d and 
     domnode. If dragging node equals d then the ghost circle will be activated and the ghost circle will be terminated if d 
