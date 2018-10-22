@@ -9,6 +9,7 @@
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/Mobile_Lesson1/documentation/login%20code.JPG)
 
 ## **The home page is developed similar to the login screen**
+![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/Mobile_Lesson1/documentation/logout%20screen.JPG)
 
 
-
+## **The home page code is as given below**
