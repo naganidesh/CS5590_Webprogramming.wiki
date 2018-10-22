@@ -14,3 +14,4 @@
 
 ## **The home page code is as given below**
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/Mobile_Lesson1/documentation/virtual%20signout%20output.JPG)
+## **If the validation flag is false or if we give the wrong credentials it will display a wrong credentials message to the user. For this, we have used the "toast".**
