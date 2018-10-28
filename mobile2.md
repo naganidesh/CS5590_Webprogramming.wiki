@@ -4,4 +4,6 @@
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20assignment%20%202/documentation/activity%20cofee.JPG)
 ## **by clicking on the buttons it will be redirected to a different as per the intent created for the button. The code for this is as shown below**
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20assignment%20%202/documentation/buttons%20code.JPG)
-![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20assignment%20%202/documentation/ordersummary.JPG)
+## **When we give the name and the order what we want and click on summary then it calculates the price and displays the summary using different methods**
+
+![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20assignment%20%202/documentation/ordersummary.JPG)**
