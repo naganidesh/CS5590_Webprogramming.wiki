@@ -1,5 +1,7 @@
 # **PIZZA AND COFFEE ORDER APPLICATION**
-## **The front end for the application is done by using three intents in android studio**
+## **The front end for the application is done by using different intents in android studio**
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20assignment%20%202/documentation/my%20order.JPG)
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20assignment%20%202/documentation/activity%20cofee.JPG)
+## **by clicking on the buttons it will be redirected to a different as per the intent created for the button. The code for this is as shown below**
+
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20assignment%20%202/documentation/ordersummary.JPG)
