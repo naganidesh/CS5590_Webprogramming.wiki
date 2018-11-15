@@ -2,3 +2,5 @@
 ## **Here we are modifying the current location by using the location service and geocoder classes**
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20icp%204/Documentation/Main.PNG)
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20icp%204/Documentation/location1.PNG)
+# **CAMERA**
+## **Here we are modifying the camera activity class to capture the image**
