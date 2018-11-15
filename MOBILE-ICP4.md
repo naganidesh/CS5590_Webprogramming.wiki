@@ -12,3 +12,5 @@
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20icp%204/Documentation/record_3.PNG)
 ## **This is the code for audio microphone**
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20icp%204/Documentation/audio%20record%20.png)
+# **STORAGE**
+## **here we are modifying the storage activity class to store and display the stored text**
