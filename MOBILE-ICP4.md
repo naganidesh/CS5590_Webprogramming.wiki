@@ -5,3 +5,5 @@
 # **CAMERA**
 ## **Here we are modifying the camera activity class to capture the image**
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20icp%204/Documentation/Camera%20(1).PNG)
+# **AUDIO**
+## **Here we are modifying the audio activity class to record the audio**
