@@ -8,3 +8,4 @@
 # **AUDIO**
 ## **Here we are modifying the audio activity class to record the audio**
 ![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20icp%204/Documentation/record_1.PNG)
+![](https://github.com/naganidesh/CS5590_Webprogramming/blob/master/mobile%20icp%204/Documentation/record_2.PNG)
