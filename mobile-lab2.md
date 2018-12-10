@@ -1,21 +1,21 @@
 # **Designing an Android application with underlying features.**
-Service: Use hardware features like Sensors, Media, Location or Camera.
-API: Use Machine Learning or Social Media related API. 
-Storage: Use firebase, file storage or open SQLite.
-Layout: Use one grid Layout. 
+1. Service: Use hardware features like Sensors, Media, Location or Camera.
+2. API: Use Machine Learning or Social Media related API. 
+3. Storage: Use firebase, file storage or open SQLite.
+4. Layout: Use one grid Layout. 
 
 # **Objective:**
 **## To design an Android Application using the below features.**
-Service: Use hardware features like Sensors, Media, Location or Camera.
-API: Use Machine Learning or Social Media related API. 
-Storage: Use firebase, file storage or open SQLite.
-Layout: Use one grid Layout. 
+1. Service: Use hardware features like Sensors, Media, Location or Camera.
+2. API: Use Machine Learning or Social Media related API. 
+3. Storage: Use firebase, file storage or open SQLite.
+4. Layout: Use one grid Layout. 
 
 **# Approach:**
-Using Firebase auth created a register and Login page.
-For arranging the home page buttons created a grid layout. 
-To analyze the image display score created camera application.
-To display the location which the user enters and also for displaying current location created a map layout.
+1. Using Firebase auth created a register and Login page.
+2. For arranging the home page buttons created a grid layout. 
+3. To analyze the image display score created camera application.
+4. To display the location which the user enters and also for displaying current location created a map layout.
 
 **# List of modules used:**
 Login.
