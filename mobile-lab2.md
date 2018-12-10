@@ -1,27 +1,28 @@
 # **Designing an Android application with underlying features.**
-a.	Service: Use hardware features like Sensors, Media, Location or Camera.
-b.	API: Use Machine Learning or Social Media related API. 
-c.	Storage: Use firebase, file storage or open SQLite.
-d.	Layout: Use one grid Layout. 
+Service: Use hardware features like Sensors, Media, Location or Camera.
+API: Use Machine Learning or Social Media related API. 
+Storage: Use firebase, file storage or open SQLite.
+Layout: Use one grid Layout. 
 
 # **Objective:**
 **## To design an Android Application using the below features.**
-a.	Service: Use hardware features like Sensors, Media, Location or Camera.
-b.	API: Use Machine Learning or Social Media related API. 
-c.	Storage: Use firebase, file storage or open SQLite.
-d.	Layout: Use one grid Layout. 
+Service: Use hardware features like Sensors, Media, Location or Camera.
+API: Use Machine Learning or Social Media related API. 
+Storage: Use firebase, file storage or open SQLite.
+Layout: Use one grid Layout. 
+
 **# Approach:**
-	Using Firebase auth created a register and Login page.
-	For arranging the home page buttons created a grid layout. 
-	To analyze the image display score created camera application.
-	To display the location which the user enters and also for displaying current location created a map layout.
+Using Firebase auth created a register and Login page.
+For arranging the home page buttons created a grid layout. 
+To analyze the image display score created camera application.
+To display the location which the user enters and also for displaying current location created a map layout.
 
 **# List of modules used:**
-	Login.
-	Register.
-	Home.
-	Camera.
-	Maps.
+Login.
+Register.
+Home.
+Camera.
+Maps.
 
 
 
@@ -38,40 +39,44 @@ d.	Layout: Use one grid Layout.
 
 
 
-	 Code for xml layout in home activity. 
-	Home activity Java code.  
+ Code for xml layout in home activity. 
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/menuxml.png)
+
+Home activity Java code.  
 
 
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/homejava.PNG)
 
+xml layout for login page.
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/loginxml.png)
 
-	Login and register Java code.
+java code for login page.
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/loginjava.PNG)
  
- 
+xml layout for maps activity
 
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/mapxml.png)
 
-	Xml code for menu.
+java code for maps activity
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/mapjava.PNG)
 
- 
+xml layout for register
 
-	For maps Java code is as shown:
- 
-	Camera Xml code is shown below. 
-	Camera activity Java code is as below: 
- 
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/regxml.png)
 
+java code for register activity
 
-	Xml layout for register: 
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/regjava.PNG)
 
+xml for camera
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/camxml.png)
 
+java code for camera
 
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/camerajava.PNG)
 
-
-Output for Login page:
- 
-
-Output for Menu page: 
-
-
-
-Oiutput for Maps: 
-Output for camera: 
+**output**
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/loginop.png)
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/menuop.png)
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/mapop.png)
+![](https://github.com/praveenpoluri/web-technologies/raw/master/lab4/lab4doc/camop.png)
