@@ -1,5 +1,5 @@
 # **Designing an Android application with underlying features.**
-a.	Service: Use hardware features like Sensors, Media, Location or Camera.****
+a.	Service: Use hardware features like Sensors, Media, Location or Camera.
 b.	API: Use Machine Learning or Social Media related API. 
 c.	Storage: Use firebase, file storage or open SQLite.
 d.	Layout: Use one grid Layout. 
