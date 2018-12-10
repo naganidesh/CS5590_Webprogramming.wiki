@@ -18,11 +18,11 @@
 4. To display the location which the user enters and also for displaying current location created a map layout.
 
 **# List of modules used:**
-Login.
-Register.
-Home.
-Camera.
-Maps.
+1. Login.
+2. Register.
+3. Home.
+4. Camera.
+5. Maps.
 
 
 
