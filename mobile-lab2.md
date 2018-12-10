@@ -1,22 +1,22 @@
-Designing an Android application with underlying features.
-a.	Service: Use hardware features like Sensors, Media, Location or Camera.
+# **Designing an Android application with underlying features.**
+a.	Service: Use hardware features like Sensors, Media, Location or Camera.****
 b.	API: Use Machine Learning or Social Media related API. 
 c.	Storage: Use firebase, file storage or open SQLite.
 d.	Layout: Use one grid Layout. 
 
-Objective:
-To design an Android Application using the below features.
+# **Objective:**
+**## To design an Android Application using the below features.**
 a.	Service: Use hardware features like Sensors, Media, Location or Camera.
 b.	API: Use Machine Learning or Social Media related API. 
 c.	Storage: Use firebase, file storage or open SQLite.
 d.	Layout: Use one grid Layout. 
-Approach:
+**# Approach:**
 	Using Firebase auth created a register and Login page.
 	For arranging the home page buttons created a grid layout. 
 	To analyze the image display score created camera application.
 	To display the location which the user enters and also for displaying current location created a map layout.
 
-List of modules used:
+**# List of modules used:**
 	Login.
 	Register.
 	Home.
